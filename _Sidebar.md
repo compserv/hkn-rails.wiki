@@ -1,0 +1,7 @@
+- [[Home]]
+- [[Rails basics|rails-basics]]
+- [[Rails setup|rails-setup]]
+- [[Rails layout|rails-layout]]
+- [[Rails deployment|rails-deploy]]
+- [[Debian migration|migration]]
+- [[Course map|course-map]]
